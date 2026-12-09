@@ -6,6 +6,8 @@ Talent Intelligence Hub is an AI-powered workforce analytics platform that colle
 
 The platform is designed to help recruiters, hiring managers, workforce planners, and job seekers understand global hiring trends, skill demand, salary benchmarks, and talent availability.
 
+Demo Link: [![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Talent_Intelligence_Hub-brightgreen?style=for-the-badge)](https://talent-intelligence-hub.onrender.com/)
+
 ---
 
 ## Objectives
