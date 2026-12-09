@@ -1,82 +1,124 @@
+
 import json
+import os
+import time
+from pathlib import Path
+
 import requests
 from dotenv import load_dotenv
-import os
 
 load_dotenv()
 
 APP_ID = os.getenv("ADZUNA_APP_ID")
 APP_KEY = os.getenv("ADZUNA_APP_KEY")
 
-print("APP_ID:", APP_ID)
-print("APP_KEY:", APP_KEY)
+if not APP_ID or not APP_KEY:
+    raise SystemExit(
+        "Missing Adzuna API credentials."
+    )
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+RAW_DIR = BASE_DIR / "data" / "raw"
+RAW_DIR.mkdir(parents=True, exist_ok=True)
+
+OUTPUT_FILE = RAW_DIR / "jobs_raw.json"
+
+COUNTRY = "in"
 
 SEARCH_TERMS = [
-
     "Data Scientist",
-
     "Machine Learning Engineer",
-
     "Data Analyst",
-
     "Data Engineer",
-
     "AI Engineer",
-
     "GenAI Engineer",
-
     "LLM Engineer",
-
     "NLP Engineer",
-
     "MLOps Engineer",
-
-    "Business Analyst"
-
+    "Business Analyst",
 ]
+
+PAGES_PER_ROLE = 5
+RESULTS_PER_PAGE = 50
 
 all_jobs = []
 
-for search_term in SEARCH_TERMS:
+with requests.Session() as session:
 
-    print()
-    print(f"===== {search_term} =====")
+    for search_term in SEARCH_TERMS:
 
-    for page in range(1, 6):
+        print(f"\n===== {search_term} =====")
 
-        url = (
-            f"https://api.adzuna.com/v1/api/jobs/in/search/{page}"
-            f"?app_id={APP_ID}"
-            f"&app_key={APP_KEY}"
-            f"&results_per_page=50"
-            f"&what={search_term.replace(' ', '%20')}"
-            f"&content-type=application/json"
-        )
+        for page in range(1, PAGES_PER_ROLE + 1):
 
-        print(f"Downloading page {page}...")
+            url = (
+                "https://api.adzuna.com/v1/api/jobs/"
+                f"{COUNTRY}/search/{page}"
+            )
 
-        response = requests.get(url)
+            params = {
+                "app_id": APP_ID,
+                "app_key": APP_KEY,
+                "results_per_page": RESULTS_PER_PAGE,
+                "what": search_term,
+                "sort_by": "date",
+                "content-type": "application/json",
+            }
 
-        if response.status_code == 200:
+            print(f"Downloading page {page}...")
 
-            data = response.json()
+            try:
+                response = session.get(
+                    url,
+                    params=params,
+                    timeout=60,
+                )
 
-            jobs = data.get("results", [])
+            except requests.RequestException:
+                raise SystemExit(
+                    f"Network error: {search_term}, page {page}"
+                ) from None
+
+            if response.status_code != 200:
+                raise SystemExit(
+                    f"API request failed: HTTP "
+                    f"{response.status_code} "
+                    f"for {search_term}, page {page}"
+                )
+
+            try:
+                data = response.json()
+            except ValueError:
+                raise SystemExit(
+                    "Invalid JSON response from Adzuna."
+                ) from None
+
+            jobs = data.get("results")
+
+            if not isinstance(jobs, list):
+                raise SystemExit(
+                    "Unexpected API response structure."
+                )
 
             print(f"Found {len(jobs)} jobs.")
 
+            if not jobs:
+                break
+
             for job in jobs:
+
+                if not job.get("id"):
+                    continue
 
                 job["search_term"] = search_term
 
                 all_jobs.append(job)
 
-        else:
+            time.sleep(1)
 
-            print(f"Error for {search_term}")
-            print(response.status_code)
 
-# Remove duplicate jobs
+# Remove duplicate job postings
 
 unique_jobs = {}
 
@@ -88,18 +130,30 @@ final_data = {
     "results": list(unique_jobs.values())
 }
 
-with open(
-    "data/raw/jobs_raw.json",
-    "w",
-    encoding="utf-8"
-) as file:
+if not final_data["results"]:
+    raise SystemExit(
+        "No jobs collected. Existing dataset will not be replaced."
+    )
+
+
+# Save only after successful collection
+
+temp_file = OUTPUT_FILE.with_suffix(".tmp")
+
+with open(temp_file, "w", encoding="utf-8") as file:
 
     json.dump(
         final_data,
         file,
-        indent=4
+        indent=4,
+        ensure_ascii=False,
     )
 
-print()
-print("✅ Download Complete!")
-print(f"Total Unique Jobs Collected: {len(final_data['results'])}")
+temp_file.replace(OUTPUT_FILE)
+
+print("\nDownload completed successfully!")
+
+print(
+    f"Total unique jobs collected: "
+    f"{len(final_data['results'])}"
+)
