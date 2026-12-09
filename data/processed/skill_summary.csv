@@ -1,31 +1,31 @@
 skill,count
-Machine Learning,378
-Python,291
-LLM,208
-GenAI,193
-SQL,163
-Azure,137
-AWS,119
-NLP,108
-MLOps,105
-Deep Learning,90
-Databricks,84
-GCP,65
-PySpark,56
-LangChain,51
-R,45
-Statistics,39
-Power BI,35
-TensorFlow,33
-Pandas,31
-PyTorch,28
-OpenAI,27
-Kubernetes,24
-NumPy,24
-Excel,23
-Scikit-learn,21
-Docker,20
-BigQuery,19
-Vertex AI,14
-Tableau,14
-JavaScript,7
+Machine Learning,190
+GenAI,161
+LLM,137
+Python,132
+Azure,89
+AWS,84
+Databricks,71
+MLOps,64
+NLP,50
+SQL,49
+Deep Learning,47
+GCP,26
+LangChain,21
+R,18
+OpenAI,18
+Kubernetes,17
+PySpark,14
+Docker,10
+Statistics,9
+JavaScript,9
+TensorFlow,8
+PyTorch,7
+Power BI,7
+Excel,6
+Vertex AI,5
+Tableau,5
+BigQuery,4
+Pandas,4
+Scikit-learn,3
+NumPy,3
