@@ -1,0 +1,121 @@
+
+name: Talent Intelligence Hub - Job Refresh
+
+on:
+  schedule:
+    # Monday and Thursday at 9:00 AM IST
+    - cron: '30 3 * * 1,4'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: talent-intelligence-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh-job-market-data:
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install pipeline dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "pandas>=2.2,<3.0" requests python-dotenv
+
+      - name: Create data directories
+        run: |
+          mkdir -p data/raw
+          mkdir -p data/processed
+
+      - name: Collect and process job postings
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+        run: |
+          python collector/run_pipeline.py
+
+      - name: Validate updated datasets
+        run: |
+          python - <<'PY'
+          import pandas as pd
+          from pathlib import Path
+
+          folder = Path("data/processed")
+
+          required_files = {
+              "jobs_clean.csv": [
+                  "job_id", "title", "company",
+                  "posted_date", "job_url"
+              ],
+              "job_skills.csv": [
+                  "job_id", "title", "company", "skill"
+              ],
+              "skill_summary.csv": ["skill", "count"],
+              "company_summary.csv": ["company", "count"],
+              "city_summary.csv": ["city", "count"],
+          }
+
+          for filename, columns in required_files.items():
+
+              path = folder / filename
+
+              if not path.exists():
+                  raise RuntimeError(f"Missing file: {path}")
+
+              df = pd.read_csv(path)
+
+              if df.empty:
+                  raise RuntimeError(f"Empty dataset: {path}")
+
+              if not set(columns).issubset(df.columns):
+                  raise RuntimeError(f"Invalid columns: {path}")
+
+              print(f"Validated {filename}: {len(df)} rows")
+
+          jobs = pd.read_csv(folder / "jobs_clean.csv")
+
+          if jobs["job_id"].isna().any():
+              raise RuntimeError("Missing job IDs detected")
+
+          if jobs["job_id"].duplicated().any():
+              raise RuntimeError("Duplicate job IDs detected")
+
+          print("All datasets passed validation.")
+          PY
+
+      - name: Record last successful refresh
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > data/processed/last_updated.txt
+
+      - name: Commit updated datasets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/processed/jobs_clean.csv
+          git add data/processed/job_skills.csv
+          git add data/processed/skill_summary.csv
+          git add data/processed/company_summary.csv
+          git add data/processed/city_summary.csv
+          git add data/processed/last_updated.txt
+
+          if git diff --cached --quiet; then
+            echo "No data changes detected."
+          else
+            git commit -m "Automated job market data refresh"
+            git push origin HEAD:main
+          fi
