@@ -1,487 +1,667 @@
 company,count
-Accenture,153
-PricewaterhouseCoopers,43
-Amazon,37
-"NTT America, Inc.",35
-Weekday AI,32
-American Express,29
-EXL,25
-Deloitte,24
-UnitedHealth Group,22
-Genpact,21
-Infosys Limited,21
-Trigent Software Private Limited,21
-Cisco,20
-Cognizant,19
-IBM,19
-Citigroup,18
-Oracle,15
-Jobgether,15
-JPMorganChase,13
-BSR & Co,12
-Microsoft,12
-HSBC,12
-ascendion,12
-Roche,11
-MSD,11
-Teradata,11
-"Magna International, Inc",10
-Emerson,10
+Accenture,157
+Amazon,45
+Genpact,41
+PricewaterhouseCoopers,40
+Weekday AI,28
+EXL,26
+American Express,25
+Jobgether,25
+AgileEngine,24
+Oracle,24
+UnitedHealth Group,21
+Cisco,19
+Revolut,18
+"NTT America, Inc.",17
+Infosys Limited,16
+London Stock Exchange Group,15
+Citigroup,15
+MSD,12
+Cognizant,12
+Bank of America,12
+Zensar Technologies,11
+Binance,11
+Trigent Software Private Limited,11
+ascendion,10
 Amgen,10
-Google,9
-Barclays,9
-HP,9
-Zensar Technologies,9
-S&P Global,9
-Bank of America,9
-SAP,8
-London Stock Exchange Group,8
-CGI,8
-Nike,8
-Mindera,8
-Fractal,7
-Wipro,7
-Dell Technologies,7
-BlackRock,7
+CGI,10
+Barclays,10
+S&P Global,10
+Roche,9
+Nike,9
+BlackRock,9
+Walmart,8
+"Magna International, Inc",8
+IQVIA,8
+Hewlett Packard Enterprise,8
 Honeywell Technologies,7
-Natwest Group,7
-Vrinda International,7
-NeoGenCode Technologies Pvt Ltd,7
-Microsoft Corporation,7
-Broadcom,6
-Airbus,6
-GSK,6
-ADCI - Karnataka,6
-The Hartford,6
-Hewlett Packard Enterprise,6
-Capco,6
-Zimmer Biomet,6
-"Comcast India Engineering Center I, LLP",6
-Infor,6
-Verizon,6
-NielsenIQ,6
+EY,7
+embIND Embitel Technologies,7
 Comprinno,6
+Capital One,6
+Mitsubishi UFJ Financial Group,6
+NeoGenCode Technologies Pvt Ltd,6
+Fractal,6
+ADCI - Karnataka,6
+dentsu,6
+JioStar,6
+Labcorp,6
+GSK,6
+Wipro,6
+Davies,6
+Zimmer Biomet,6
+Target,6
+Microsoft Corporation,6
+Microsoft,6
+State Street,6
 Koantek,6
-Nike Inc.,5
-AstraZeneca,5
-WSP USA,5
-Publicis Sapient,5
-EY,5
-Hexaware,5
-Comcast,5
-Quality Engineering,5
-DHL,5
-JioStar,5
+Honeywell,6
+Wells Fargo,5
+BNY,5
 NewVison,5
-Labcorp,4
-GE Vernova,4
-Goldman Sachs,4
-Staffnixcom,4
-Honeywell,4
-GE HealthCare,4
-Zorba Consulting India,4
-Signify,4
-iCapital,4
-Systango,4
-Commvault,4
-Takeda,4
-Walmart,4
-Insight Global,4
-Wealthsimple,4
-IQVIA,4
-Micron Technology,4
-EPAM Systems,4
+PrimeTalentBridge,5
+Google,5
+Staffnixcom,5
+ACV Auctions,5
+HP,5
+MongoDB,5
+WSP USA,5
+ADCI HYD 13 SEZ,5
+Deloitte,5
+BSR & Co,5
+UPS,5
+Vrinda International,5
+JLL,4
+Genl Mills India Priv,4
+Cigna Group,4
 Novartis,4
-Pfizer,4
-Bristol Myers Squibb,4
-PrimeTalentBridge,4
-TE Connectivity,4
-Archer,4
-Hitachi,4
-Avaloq,4
+Oceaneering,4
 Micron,4
-ACV Auctions,4
-eBay,4
-Lloyds Bank,4
+Wells Fargo Bank,4
 Gilead Sciences,4
-Novo Nordisk,4
-Datamatics Technologies,4
+Chubb,4
+Synchrony,4
+NVIDIA,4
+eBay,4
+Blue Machines AI,4
+HSBC,4
+Bristol Myers Squibb,4
+Monzo,4
+Capgemini,4
+Sigmoid,4
+BMW TechWorks,4
+Archer,4
+Ecolab,4
+DHL,4
+Dell Technologies,4
 Medtronic,4
-Ensemble Global,3
-Fidelity International,3
-Increasingly,3
-DBS Bank,3
-Genl Mills India Priv,3
-Acme Services Private Limited,3
-DBTECH,3
-Artivatic,3
-TalentOne HR Consulting LLP,3
-Cognizant Technology Solutions India Pvt Ltd,3
-Mercor,3
-Unison Group,3
-Cephas Consultancy Services Private Limited,3
-AT&T,3
-Kavi Software Technologies Private Limited,3
-Maersk,3
-Equifax,3
-Salesforce,3
-SpaceX,3
+Nike Inc.,4
+Lloyds Bank,4
+Hexaware,4
+Siemens Healthineers,4
+IBM,4
+Emerson,4
+Revvity,4
+Airbus,4
+Marsh McLennan,4
+OSTTRA,4
+Zorba Consulting India,4
+Veralto,4
+Papigen,4
+Evnek Technologies Pvt Ltd,4
+Commonwealth Bank of Australia,3
 "Gilead Sciences, Inc.",3
-NVIDIA,3
-UPS,3
-Colgate-Palmolive Company,3
-BMW TechWorks,3
-SBI Card,3
-Expedia,3
-Eli Lilly and Company,3
-Databricks,3
-Ford Motor Company,3
-ExxonMobil,3
-"DKS Sports, an Agentic Capability Center ",3
+The Vanguard Group,3
+Maersk,3
+Vanguard,3
+NielsenIQ,3
+TE Connectivity,3
 The Nielsen Company,3
-Ford Motor,3
-Chubb,3
-Wolters Kluwer,3
-F5 Networks,3
+Teladoc Health,3
+Synechron,3
 Lowe's Home Centers,3
-Cardinal Health,3
-OSTTRA,3
-Rocket Software,3
-Blue Machines AI,3
-Dealpath,3
-LTV.ai,3
-Mastercard,3
-Amazon Web Services ,3
-TRM Labs,3
-Vanguard India,3
-Capgemini,3
-Omterra,3
-AECOM,3
-Colt Technology Services,3
-CIBC India,3
-Bybit,2
-TVH,2
-Reckitt,2
-Durapid Technologies Pvt Ltd,2
-ASSPL - Karnataka,2
-HID,2
-Diensten Tech Limited,2
-viraaj hr solutions,2
-Ascentt,2
-DWF,2
-U.S. Bank,2
-GeekSoft Consulting,2
-Arminus,2
-VDart Software Services Pvt. Ltd.,2
-Bajaj Finance,2
-Kotak Mahindra Bank,2
-Michelin,2
-Elsevier,2
-GCC India,2
-Arthan,2
-Chevron,2
-Synechron,2
-Guidewire,2
-Stryker,2
-Turium,2
-Opella Healthcare IN P.,2
-Oceaneering,2
-WM,2
-Amagi,2
-GoTymeX,2
-Cutshort Lightning,2
-Block,2
-Seismic,2
-7-Eleven Global Solution Center – India,2
-Thryve Digital Health LLP,2
-FactSet,2
-Charles Schwab India,2
-Revvity,2
-IDFC FIRST Bank,2
-Valtech,2
-eDataBae,2
-ADCI HYD 13 SEZ,2
-Public,2
-Galaxy India Opco,2
-Irth Solutions,2
-Quest Global,2
-Saksoft Limited,2
-"Logile, Inc.",2
-GE Aerospace,2
-Epsilon,2
-Johnson and Johnson,2
-CIMMYT,2
-Cigna Group,2
-MUFG Pension & Market Services,2
-Euromonitor,2
-Rimini Street,2
-Siemens Healthineers,2
-LTM,2
-Lumen,2
+SAP,3
+Cyberidentitysolutions,3
+Natwest Group,3
+PepsiCo,3
+Novo Nordisk,3
+AT&T,3
+Autodesk,3
+Schneider Electric,3
+RTX,3
+Stryker,3
+Databricks,3
+Qualys,3
+Recruiting Bond,3
+Meraki-Labs,3
+SpaceX,3
+Signify,3
+Sarvam,3
+Verizon,3
+"Comcast India Engineering Center I, LLP",3
+DBTECH,3
+AstraZeneca,3
+Salesforce,3
+CSG,3
+Capco,3
+MiQ,3
+CAI,3
+Simform,3
+Systango,3
+Commvault,3
+Zebra Technologies,3
+JPMorganChase,3
+Equifax,3
+Bajaj Finance,3
+Edwards Lifesciences,3
+Cephas Consultancy Services Private Limited,3
+Cognizant Technology Solutions India Pvt Ltd,3
+TalentOne HR Consulting LLP,3
+Cencora,3
+Mercor,3
+Artivatic,3
+Fiserv,3
+"DKS Sports, an Agentic Capability Center ",3
+Expedia,3
+Ford Motor Company,3
+VY SYSTEMS PRIVATE LIMITED,3
+EPAM Systems,2
+"Rewardsentives, Payouts, Perks, Loyalty & Engagement",2
+Invesco,2
+Blue Yonder,2
 Tower Research Capital,2
-Techjays,2
-Infosys,2
-MindBridge,2
-Vanguard,2
-Umanist Staffing LLC,2
-Avantor,2
-"Euronet Worldwide, Inc.",2
-Mashreq Bank,2
-Gemba Concepts,2
-Adobe,2
-Cencora,2
-Roboyo,2
-Condé Nast,2
+LTM,2
+3i Infotech Limited,2
+Hitachi,2
+AXA Global Business Services,2
+GE Aerospace,2
+Ingram Micro,2
+ABB,2
+Quality Engineering,2
+Irth Solutions,2
+Wolters Kluwer,2
+Advance Stores Company,2
+Ascentt,2
+U.S. Bank,2
 Light & Wonder,2
-Evnek Technologies Pvt Ltd,2
-SHI Solutions India Pvt. Ltd.,2
-Veralto,2
-Apollo Group,2
-Tejas Networks,2
-Target,2
-Autodesk,2
-Techdome,2
-embIND Embitel Technologies,2
-CAI,2
-Fresenius Medical Care,2
-Commonwealth Bank of Australia,2
-Anblicks,2
-MongoDB,2
-Model N,2
-Ampera Technologies,2
-Kraft Heinz,2
-Nationwide Global Services Center,2
-Equinix,2
-Magna International,2
-Wells Fargo Bank,2
-Wokelo AI,2
-Seven N Half,2
-People Prime Worldwide,2
-Optum India,2
-Teradyne,2
-Triomics,2
-Aaizel International Technologies Pvt Ltd,2
-Nubes Inc,2
-VY SYSTEMS PRIVATE LIMITED,2
-SiftHub,2
-Vertiv Group,2
-Nextpower,2
-Synchrony,2
-Tata Teleservices,2
-Zolvit ,2
-Turing,2
-Danaher Corporation,2
-SanDisk,2
-Cyberidentitysolutions,2
-Western Digital,2
-Nestle,2
-WNS Global Services,2
-RTX Corporation,2
-NextGen,2
-Caterpillar,2
-Danaher,2
-Marsh McLennan,2
-Entain,2
-First Solar,2
-ADCI - BLR 14 SEZ,2
+NICE,2
+Cornerstone OnDemand,2
+GE Vernova,2
+Talakunchi Networks,2
+Saksoft Limited,2
+Goldman Sachs,2
+InMobi,2
+Zelis Healthcare India,2
 Deutsche Bank,2
+Iron Mountain,2
+Brillio,2
+Majesco,2
+AB InBev,2
+Diensten Tech Limited,2
+Durapid Technologies Pvt Ltd,2
+Danaher,2
+TVH,2
+3M,2
+Okta,2
+WM,2
+eDataBae,2
+GoTymeX,2
+LT-Larsen & Toubro,2
+R1,2
+SurveyMonkey,2
+Seven N Half,2
+Workday,2
+Apps Associates,2
+SiftHub,2
+Aaizel International Technologies Pvt Ltd,2
+Wokelo AI,2
+LatentBridge,2
+SecNinjaz Technologies LLP,2
+SHI Solutions India Pvt. Ltd.,2
+GE HealthCare,2
+Equinix,2
+Weekday,2
+Galaxy India Opco,2
+Apollo Group,2
+Eli Lilly and Company,2
+Techdome,2
+Quest Global,2
+Wealthsimple,2
+Paxcom,2
+Coinbase,2
+Mesh,2
+iCapital,2
+HID,2
+Applied Information Sciences,2
+Omterra,2
+SanDisk,2
+Teradyne,2
+Wissen Technology,2
+Tech and Grow Global Pvt Ltd,2
+TRM Labs,2
+Bybit,2
+JPMorgan Chase,2
+Comcast,2
+Magna International,2
+7-Eleven Global Solution Center – India,2
+Cutshort Lightning,2
+ADCI - BLR 14 SEZ,2
+Teradata,2
+Techjays,2
+ExxonMobil,2
+MindBridge,2
+Umanist Staffing LLC,2
+Gartner,2
+Roboyo,2
+Arminus,2
+Euromonitor,2
+Google Operations Center,2
+Morgan Stanley,2
 Cynet,2
-Albertsons Companies India,2
-Officeworks,2
-RTX,2
-Beyond Key,2
-Aptiv,2
+KLA,2
+Thomson Reuters,2
+Boeing,2
+Sahaj Software,2
+Nextpower,2
 TriNet,2
+Topcoder,2
+M&G Global Services,2
+SBI Card,2
+Walmart Global Tech India,2
+FactSet,2
+Corteva Agriscience,2
+Datamatics Technologies,2
+Michelin,2
+Epiq,2
+CIMMYT,2
+Johnson Controls,2
+FedEx,2
+ICF,2
+Infosys,2
+Rippling,2
+Colt Technology Services,2
+Kadel Labs,2
+Iassess Consultants,2
+Artech Infosystems Private Limited,2
+People Prime Worldwide Private Limited,2
+Bayer,2
+Triomics,2
+Zolvit ,2
+Takeda,2
+Concentrix,2
 PublicVibe,1
-SKO,1
-Coram AI,1
+Z1 Tech,1
+Mum Aviareps Global Services,1
+KBR,1
+Acura Solution,1
+People First Consultants,1
+Hexagon Executive Search,1
+Avoma,1
+Nexus Jobs,1
+spectrum talent management,1
+ContexQ pte Ltd,1
+"Loyalty Juggernaut, Inc",1
+First Citizens India,1
+TD Synnex,1
+Arup,1
+DoubleVerify Solutions India,1
+Apex Group,1
+IIT Madras,1
+wrackle,1
+Fragma Data Systems,1
+Coursera,1
+Smart Ship Hub,1
+Albertsons Companies India,1
+Arrow Electronics,1
+"Automation Anywhere, Inc.",1
+Baker Hughes,1
+CDM Smith,1
+Cornerstone onDemand,1
+Dow,1
+We Search,1
+Alphacom Systems and Solutions,1
+Level AI,1
+Timble Technologies,1
 Qualcomm,1
 HCL Technologies Ltd,1
-Bitstack,1
-MyData Insights Private Limited,1
-Highrise Solutions LLP,1
-MoonPay,1
-Peak Hire Solutions,1
 ellow,1
-aurusai,1
-Venxr,1
-IMC,1
-Coinbase,1
-Tether Operations Limited,1
-Kadel Labs,1
-SigNoz,1
-Alphacom Systems and Solutions,1
-Happiest Resume,1
-AbleCredit,1
-We Search,1
-LeadSquared,1
-TrueBlue,1
-DigitalOcean,1
-Kirubin Technologies,1
-Level AI,1
-OKX,1
-Birg,1
-Atlas Systems,1
-Snap Analytics,1
-Nexus Jobs,1
-Rulesiq,1
-FloQast,1
-Source-Right,1
-Myntra,1
-DoorDash,1
-HyreSpree,1
-Zuper,1
-Us: Chryselys,1
-Techtorch,1
-Service Pack,1
-The Vanguard Group,1
+Volga Partners,1
+Kefilo,1
+PD Consulting,1
+Versatile.club,1
+SimForge,1
+Kuku FM,1
+atkinsrealis,1
+EDB,1
+Panasonic Avionics Corporation,1
+RTX Corporation,1
+General Motors,1
+UKG,1
+Teva Pharmaceuticals,1
+Sandvine,1
+Nutrabay,1
+Blink Charging,1
+Honeywell Aerospace,1
+Protiviti,1
+Ascentt-India,1
+CSO HR Services Pvt. Ltd.,1
+Kissht,1
+Microchip Technology Inc.,1
+Route Mobile Limited,1
+Fint Solutions,1
+Community Empowerment Lab,1
+367 agency,1
+InFynd,1
+Halliburton,1
+Masters India Private Limited,1
+ASSYSTEM,1
+WNS Global Services,1
+Smiths Detection,1
+Perficient,1
+Lifesight,1
+The Citco Group,1
+RX,1
+Alcon Research,1
+Exaze,1
+Copart,1
+MRO Careers,1
+Corning,1
+Precision Development,1
+World Wide Technology,1
+Blackhawk Network India,1
+InOpTra Digital,1
+Landmark Group,1
+Meta,1
+F5,1
+CoinDCX,1
+Ares Operations,1
+TJX,1
+MarketStar,1
+Motorola Solutions,1
+Couchbase,1
+slice,1
+Red Hat,1
+Customertimes,1
+Pilgrim,1
+YASH Technologies,1
+Ciklum India,1
+Endava,1
+Plowman Craven,1
+SLB,1
+Foundation SVKM,1
+DBS Bank,1
+Northern Trust,1
+66degrees,1
+FinThrive,1
+Illumina,1
+Lemon Yellow,1
+Alight Services India,1
+Smytten,1
+True Talent Solutions Partners,1
+Duck Creek Technologies,1
+GM,1
+ALS Global,1
+DTCC,1
+Momentum Group Limited,1
+Movado Group,1
+Worldwide Clinical Trials,1
+Rana AI,1
+Digi-Key Electronics & Automation Trading Privacy Limited,1
+Fragomen,1
+Akamai,1
+Dow Chemical,1
+Ness Digital Engineering,1
+RSM,1
+Broadridge,1
+NCR Voyix,1
+the Company,1
+Medline,1
+Cushman & Wakefield,1
+Arrow,1
+DeepIntent,1
+MassMutual,1
+IT Training and Certification Courses,1
+Broadridge India,1
+DRW,1
+MoonPay,1
+Kavi India,1
+Apna,1
+NetApp,1
+Softobiz,1
+Solvios Technology,1
+Beyond Key,1
+Sovos,1
+Ericsson,1
+Opella,1
+Trintech,1
+FICO,1
+NonStop io Technologies Pvt Ltd,1
+Nomiso,1
+Work'sTruly,1
+ADCI HYD 20 SEZ,1
+Amazon Dev Center India - Hyderabad,1
+Infor,1
+Vanguard India,1
+NatWest Group,1
+isolved,1
+Model N,1
+Starburst,1
+Alation,1
+Cummins,1
+Neolytix,1
+Netskope,1
+Clarivate,1
+TTEC,1
+"Euronet Worldwide, Inc.",1
+Toolyt,1
+Axis My India Limited,1
+Rapsys Technologies Pte Ltd.,1
+Orange Business,1
+Danaher Corporation,1
+Colgate-Palmolive,1
+Rocket Software,1
+Providence India,1
+RX Global,1
+ANB IT SERVICES STAFFING,1
+DriveWealth,1
+Chainlink Labs,1
+Tools for Humanity,1
+Robinhood,1
+StraitsX,1
+RedString,1
+Siemens,1
+Micron Technology,1
+Thryve Digital Health LLP,1
+Bridgestone Americas,1
+Seismic,1
+Oddr,1
+SDM Technology,1
+Turium,1
+Lattice Malaysia,1
+Empower Retirement,1
+Rocket Software Development India,1
+Increasingly,1
+DataXWorks,1
+Ensemble Global,1
+Matrix Global,1
+Orbion Infotech,1
+Nationwide Global Services Center,1
+CertifyOS,1
+Caterpillar,1
+Bright Money,1
+Softview Infotech,1
+Rentomojo,1
+Kinaxis Inc.,1
+HERE,1
+Inspire Brands Hyderabad Support Center,1
+Arch,1
+DIRECTV India,1
+FM India,1
+CIBC India,1
+Ferguson,1
+YO IT Consulting,1
+Palo Alto Networks,1
+Innefu Labs Limited,1
+Viamagus Select,1
+Amazon Music,1
+Align Technology,1
+Amazon Web Services ,1
+Sattva Consulting,1
+Acme Services Private Limited,1
+Tazapay,1
+Colgate-Palmolive Company,1
+Nasugroupcom,1
+Techolution,1
+ixigo,1
+"KMK Consulting, Inc.",1
+Goodyear,1
+Availity,1
+Zeta Global,1
+F5 Networks,1
+Alfa Laval Spiral,1
+Circana Careers,1
+Parspec,1
+Valtech,1
+Coupa Software,1
+Bolna AI,1
+NTT Global Data Centers,1
+Soterius,1
+ICG Medical,1
+Bread Financial,1
+Genesys,1
+Mondelēz International,1
+Houlihan Lokey,1
+Paytm,1
+HighLevel,1
+SAM Manpower and Career Services LLP,1
+Subhasis Mohanty ,1
+Burns & McDonnell,1
+Clann Staffing,1
+Grazitti Interactive,1
+Kanerika Inc,1
+Mobillor,1
+RingCentral,1
+USEReady Technology,1
+Code and Theory,1
+Shell,1
+FIS Capital Markets,1
+Lera Technologies,1
+Nearform,1
+Anblicks,1
+Sabre,1
+USV,1
+Nurix,1
+Entrupy,1
+Wayground,1
+VDart Software Services Pvt. Ltd.,1
+Innova software Services Inc,1
+CODEMONK,1
+Eaton Corporation,1
+ASSPL - Karnataka,1
+Dr Reddy's Laboratories Limited,1
+Mavenir,1
+MUFG Pension & Market Services,1
+Trading Technologies,1
+Renault Group,1
+Pure Storage,1
+Johnson and Johnson,1
+EOS,1
+BNY Mellon,1
+Zillow,1
+WSP,1
+BP,1
+Procore Technologies Construction,1
 Ubisoft,1
-Fragma Data Systems,1
-wrackle,1
 RADcube - A NLogix Company,1
-Zealant Consulting Group,1
-IIT Madras,1
+Guidant Global India,1
+Epsilon,1
 Sii Poland,1
 Career Guidance Technologies,1
-Sizzle,1
-Qrata,1
 TalentRise International,1
-imdNEXT Consulting Services,1
 Training Basket,1
 dotSolved System Inc.,1
 Quantiphi,1
-USV,1
-Niki.ai,1
-Timble Technologies,1
-Guidant Global India,1
-DRW,1
-JPMorgan Chase,1
-Scaling Theory,1
-Archstore Tech Solutions Pvt,1
-BCG X,1
-Cynet Corp,1
-RemoteStar,1
-Peakflo,1
+Flex,1
+Sourcebae,1
+CME Group,1
+Source-Right,1
+Myntra,1
+DoorDash,1
+Zuper,1
+Us: Chryselys,1
+Techtorch,1
+Everseen,1
+Fortrea,1
+BlackLine Systems Development and Services,1
+The Hartford,1
+Distro,1
+Reltio,1
+CrowdStrike,1
+Zealant Consulting Group,1
 Trianz,1
 McAfee,1
 Deliveroo,1
-Fiserv,1
 ClanX,1
-CME Group,1
+"Logile, Inc.",1
+Block,1
 Navacle org,1
-BigRio,1
-Optum,1
-UOA Immigration Lawyers,1
-Broadridge India,1
 Sphera,1
+TEGNA India,1
+SS&C,1
+Algoworks,1
+Generac,1
 Us: CLOUDSUFI,1
-Rivendell Technologies Inc,1
-BigHit,1
-algoleap,1
 "McAfee, Inc.",1
 Pegasystems,1
-Flex,1
-Sourcebae,1
-Daikin,1
-Chimera Technologies Pvt. Ltd.,1
-DNEG,1
-Meraki-Labs,1
-Alight Services India,1
-Ralph Lauren,1
-Aligned Automation,1
-MX Build Technologies India,1
-Prismforce,1
-ContexQ pte Ltd,1
-CloudThat,1
-Infilect,1
-Auriga IT,1
-TecQubes Technologies,1
-spectrum talent management,1
-SCRY AI,1
-MResult Services,1
-Successive Digital,1
-Topcoder,1
-WordPress › Error,1
-Avoma,1
-Simform,1
-Advanced Energy,1
-Hexagon Executive Search,1
-Informa Group Plc.,1
-Zelis Healthcare India,1
-PUMA,1
-E2M: E2M,1
-Recruiting Bond,1
-Oportun,1
-Priceline,1
-Convera,1
-Bean HR Consulting,1
-Chalhoub Group,1
-Hashone Careers Private Limited,1
-BOLD,1
-Philips,1
-gohire,1
-WITS Innovation Lab,1
-NAM Info Pvt Ltd,1
-"Loyalty Juggernaut, Inc",1
-Safran,1
-Techify Solutions,1
-Antal International Network,1
-Enormous Enterprise LLC,1
-Bullish,1
-Wisdom AI,1
-Norstella,1
-Strattmont,1
-eClerx,1
-Zimperium,1
-Syneos Health,1
-Stripe,1
-Ecolab,1
-Roninfotech Services,1
-Thinqor,1
-Techwize,1
-KimCC Services Pvt Ltd,1
+Modernizing Medicine,1
+Happiest Resume,1
+LeadSquared,1
+FloQast,1
+Fresenius Medical Care,1
+Avantor,1
+Amagi,1
+Snap Analytics,1
+ChargePoint,1
+viraaj hr solutions,1
+Highrise Solutions LLP,1
+IMC,1
+IDFC FIRST Bank,1
+BCG X,1
+Cynet Corp,1
+RemoteStar,1
+WePlacement,1
+Venxr,1
+Kavi Software Technologies Private Limited,1
+TrueBlue,1
+Birg,1
+Tejas Networks,1
+SigNoz,1
+Western Digital,1
+Tether Operations Limited,1
+World Bank Group,1
+GitLab,1
+ABC Fitness,1
+Proofpoint,1
+Russell Investments,1
+Razorpay,1
+DWS,1
+Verve,1
 EMB Global,1
 Bosch Group,1
 McCormick & Company,1
-People Prime Worldwide Private Limited,1
-HomoBotics Consulting Inc,1
+Adobe,1
 Bloomberg,1
-BD ,1
-GeniaTEQ,1
+Aptiv,1
 loanDNA,1
-Brillio,1
 UptimeAI,1
-Thomson Reuters,1
+Vertiv Group,1
 AlphaSense,1
-Duranta Infotech Pvt Ltd,1
 TMUS Global Solutions,1
-Thotnr Consulting Pvt Ltd,1
-nCircle Tech Pvt. Ltd.,1
-Becton Dickinson Medical Devices,1
-Keywords Studios,1
-Leegality,1
+Kraft Heinz,1
 Fanatics Commerce,1
+Mashreq Bank,1
 Kaplan,1
-WePlacement,1
-Kitab,1
-Volante Technologies,1
-People First Consultants,1
-Acura Solution,1
-Sarvam,1
-TransUnion,1
-Kloudspot,1
-Happening Design Studio Pvt Ltd,1
-httpswwwicloudemscomvlog,1
-Gradientflo Labs,1
-Gainwell Technologies LLC,1
-INDEGENE LIMITED,1
-Barry-Wehmiller,1
-Google Operations Center,1
-Intel,1
-ZEISS,1
-SecNinjaz Technologies LLP,1
-Oaktree Capital Management,1
-Marble X,1
+Southwest Airlines,1
 ALTRAIZE,1
 Astellas Pharma,1
 Talent Join,1
@@ -490,250 +670,106 @@ DXC Technology,1
 ACI Worldwide,1
 Digit88 Technologies,1
 Analog Devices,1
-CLOUDSUFI,1
-Verisk,1
-Mitsubishi UFJ Financial Group,1
-Saab,1
-Centific,1
-Rolls-Royce,1
-Conga,1
-PepsiCo,1
-Coherent Corp.,1
-Cummins,1
-Axi,1
-RX Global,1
-Fluor Corporation,1
-Smith & Nephew,1
-Linxon,1
-Grazitti Interactive,1
-Saxo Bank,1
-Smart Data Solutions,1
-Nagarro,1
-Mum Aviareps Global Services,1
-Akamai,1
-Navex,1
-Baxter,1
-Blackstone,1
-Southwest Airlines,1
-Fidelity,1
-Solera,1
-Metayb Metayb,1
-Johnson Controls,1
-Amazon Advertising,1
-SS&C,1
-Standard Chartered India,1
-The Depository Trust & Clearing Corporation ,1
-Franklin Templeton,1
-River,1
-YO IT Consulting,1
-Palo Alto Networks,1
-Events by L,1
-Blue Yonder,1
-Vertex Inc.,1
-Siemens,1
-Softobiz,1
-Welocity.ai,1
-NTT DATA Business Solutions,1
-BetaNXT,1
-VSERVE EBUSINESS SOLUTIONS INDIA PRIVATE LIMITED,1
-ALS,1
-TechnipFMC,1
-Oliver Wyman,1
-MiQ,1
-Bridgestone Americas,1
-HuntingCube,1
-Momentum Services,1
-Xpansiv,1
-Tech and Grow Global Pvt Ltd,1
-Deltek,1
-Oddr,1
-Linearloop,1
-Aanet Talent Global Solutions,1
-SDM Technology,1
-Fulcrum Digital,1
-PowerSchool,1
-Rocket Software Development India,1
-Bechtel,1
-Corning,1
-Neolytix,1
-Digital Links Inc,1
-creospan private limited,1
-Versatile.club,1
-CSO HR Services Pvt. Ltd.,1
-SAP IT Business Systeme,1
-Entain India,1
-Logward,1
-Scalio,1
-Arohana Tech Solutions Private Limited,1
-Fusion Consulting,1
-Cassini Systems,1
-FlexiLoans,1
-AtkinsRéalis,1
-DataXWorks,1
-66degrees,1
-Quantum IT Innovation,1
-McFadyen Digital,1
-Elastic,1
-Papigen,1
-CDM Smith,1
-Orbion Infotech,1
-Matrix Global,1
-SmarTek21,1
-Techwise Digital,1
-Atharv Consultings,1
-Alphaspec Consulting LLP,1
-ASSYSTEM,1
-Cohesity,1
-Strada,1
-Zscaler,1
-Modulr,1
-BNY Mellon,1
-Parexel,1
-Colgate-Palmolive,1
-Edwards Lifesciences,1
-Iron Mountain,1
-Addepar,1
-Lattice Malaysia,1
-RELX INC,1
-DISA,1
-Allstate,1
-Foundit,1
-Corteva Agriscience,1
-IBS Software,1
-"Caterpillar, Inc.",1
-"Cadence Design Systems, Inc.",1
-ADP,1
-Ansell,1
-"Ventra Health, Inc.",1
-Varaha,1
-Antal International,1
-Spirax-Sarco Ltd.,1
-Axis My India Limited,1
-Rapsys Technologies Pte Ltd.,1
-Infopro Learning,1
-Empower Retirement,1
-ZeroFOX,1
-Extreme Networks India Private,1
-Subhasis Mohanty ,1
-Artech Infosystems Private Limited,1
-NetApp,1
-Burns & McDonnell,1
-Clann Staffing,1
-P99SOFT,1
-Kanerika Inc,1
-Incubyte,1
-Mobillor,1
-RingCentral,1
-Qualys,1
-USEReady Technology,1
-Paytm,1
-Flutter Entertainment India LLP,1
-Moody's,1
-AXA Global Business Services,1
-Glory,1
-ABB,1
-Shell,1
-Telstra,1
-GEDU Global Education,1
-Sanofi,1
-Milliman,1
-DNV,1
-Sigmoid,1
-Kaapro Management Solutions,1
-TTEC,1
-Nearform,1
+Avient,1
 Microchip,1
-Code and Theory,1
-Nurix,1
-Entrupy,1
-Wayground,1
-Innova software Services Inc,1
-LatentBridge,1
-CODEMONK,1
-Bayer,1
-Eaton Corporation,1
-Kavi India,1
-Dr Reddy's Laboratories Limited,1
-Weekday,1
-Mavenir,1
-Ingram Micro,1
-OKTO PAYMENTS,1
-SAM Manpower and Career Services LLP,1
-Finastra Technology,1
-Vashi Integrated Solutions Limited,1
-Electrolux,1
-M&G Global Services,1
-Tyson Foods,1
-Illumina,1
-Trading Technologies,1
-Resmed,1
-Renault Group,1
-Pure Storage,1
-Tyson IT solutions India,1
-Shippeo,1
-Rockwell Automation,1
-Johnson & Johnson,1
-People Impact,1
-Mondelēz International,1
-State Street,1
-RedString,1
-Conduent Business Services India LLP,1
-Kemin Industries,1
-Sattva Consulting,1
-BECO BECO,1
-Next-Link,1
-Arivu Educational Consultants,1
-Tazapay,1
-Smiths Group,1
-Döhler GmbH,1
-Wabtec,1
-Version 1,1
-Elanco,1
-WSP,1
-Iassess Consultants,1
-Virtual Connect Solutions,1
-Rentomojo,1
-Welocity,1
-Benchmark IT Solutions India Pvt Ltd,1
-Kinaxis Inc.,1
-HERE,1
-Inspire Brands Hyderabad Support Center,1
-Arch,1
-DIRECTV India,1
-FM India,1
-Ferguson,1
-Chevron Corporation,1
-AiVantage,1
-V4C.ai,1
-Softview Infotech,1
-Sanofi Group,1
-UKG,1
-Wise,1
-Sabre,1
-isolved,1
-Epiq,1
-Blackbaud,1
-KLA,1
-Alfa Laval Spiral,1
-Circana Careers,1
-NOV,1
-Parspec,1
-RSM,1
-Flight Centre,1
-Birlasoft,1
-Ralliant,1
-Coupa Software,1
-DTCC,1
-Conduent,1
-"NTT DATA, Inc.",1
-Innefu Labs Limited,1
-Arting Digital Private Limited,1
-Cotiviti,1
-Dow,1
-Invesco,1
-Viamagus Select,1
-Amazon Music,1
-Align Technology,1
-Walmart Global Tech India,1
-Macquarie Group,1
-NatWest Group,1
+Magnum ICC IN Service Co,1
+Azira,1
+Levi Strauss,1
+Evotix Limited,1
+Kaseya,1
+Gradientflo Labs,1
+Gainwell Technologies LLC,1
+INDEGENE LIMITED,1
+Barry-Wehmiller,1
+CLOUDSUFI,1
+Intel,1
+Q2 Software,1
+Cardinal Health,1
+Copeland,1
+Fortive,1
+MRI,1
+Candescent,1
+Global Payment Holding Company,1
+Enview,1
+ZEISS,1
+Condé Nast,1
+Auriga IT,1
+E2M: E2M,1
+SCRY AI,1
+MResult Services,1
+Successive Digital,1
+WordPress › Error,1
+Advanced Energy,1
+Informa Group Plc.,1
+PUMA,1
+dunnhumby,1
+Redwood Software,1
+Volante Technologies,1
+TransUnion,1
+Kloudspot,1
+Happening Design Studio Pvt Ltd,1
+httpswwwicloudemscomvlog,1
+Ampera Technologies,1
+Bean HR Consulting,1
+BOLD,1
+Philips,1
+gohire,1
+WITS Innovation Lab,1
+Enormous Enterprise LLC,1
+Norstella,1
+Syneos Health,1
+DNEG,1
+Ralph Lauren,1
+Aligned Automation,1
+MX Build Technologies India,1
+Prismforce,1
+CloudThat,1
+Infilect,1
+Service Pack,1
+HyreSpree,1
+BigHit,1
+Rivendell Technologies Inc,1
+Zimperium,1
+eClerx,1
+Strattmont,1
+Wisdom AI,1
+Techify Solutions,1
+Safran,1
+Roninfotech Services,1
+NAM Info Pvt Ltd,1
+Chalhoub Group,1
+Oportun,1
+Priceline,1
+Convera,1
+EC-Council,1
+Chaosology Technologies Private Limited,1
+Niki.ai,1
+imdNEXT Consulting Services,1
+Qrata,1
+Sizzle,1
+MyData Insights Private Limited,1
+Rulesiq,1
+Atlas Systems,1
+Bechtel,1
+HomoBotics Consulting Inc,1
+KimCC Services Pvt Ltd,1
+Techwize,1
+Thinqor,1
+Marble X,1
+Oaktree Capital Management,1
+Peakflo,1
+Leegality,1
+Unison Group,1
+Keywords Studios,1
+Becton Dickinson Medical Devices,1
+Thotnr Consulting Pvt Ltd,1
+GeniaTEQ,1
+BD ,1
+UOA Immigration Lawyers,1
+BigRio,1
+Daikin,1
+Archstore Tech Solutions Pvt,1
+Scaling Theory,1
+aurusai,1
+Peak Hire Solutions,1
+Esko,1
